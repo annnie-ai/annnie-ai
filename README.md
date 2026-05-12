@@ -44,3 +44,16 @@ Because light attracts bugs.
 
 ---
 [![](https://visitcount.itsvg.in/api?id=***[Your GitHub Username]***&icon=0&color=0)](https://visitcount.itsvg.in)
+# 👋 About Me:
+
+<br>📚 I'm an undergraduate at the **University of Nairobi (UON)**, currently pursuing **Pure Chemistry** (Class of 2028).
+<br>💻 I'm a passionate developer and AI specialist, currently specializing in **Python** and **MySQL** at **Emobilis Institute**.
+<br>🤖 I am also a graduate of the **Moringa School AI Access Program**, focusing on LLM evaluation and data annotation.
+<br>🚀 **Project Lead:** Currently overseeing a technical community project (reached 50% milestone!).
+<br>⌨️ **Efficiency:** Professional transcriptionist with a speed of **60 WPM** (99% Accuracy).
+
+## 💡 Current Focus & Tech Stack:
+* **Languages:** Python, SQL, Swahili, English
+* **Databases:** MySQL
+* **STEM:** Pure & Physical Chemistry (Molecular Symmetry)
+* **Learning:** Object-Oriented Programming & AI Infrastructure
